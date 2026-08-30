@@ -1,0 +1,61 @@
+Order ID,Order Date,Region,Category,Product,Customer Segment,Quantity,Revenue,Cost,Profit,Discount
+ORD-1001,2025-01-15,North,Technology,Cloud Server Pro,Enterprise,5,12500,7500,5000,0.05
+ORD-1002,2025-01-18,West,Electronics,Smart Display 4K,Consumer,12,3600,2400,1200,0.10
+ORD-1003,2025-01-22,South,Office Supplies,Ergonomic Chair,Corporate,8,2400,1600,800,0.00
+ORD-1004,2025-01-28,East,Furniture,Standing Desk Wood,Corporate,4,3200,2000,1200,0.05
+ORD-1005,2025-02-02,North,Technology,AI Workstation,Enterprise,3,15000,9000,6000,0.00
+ORD-1006,2025-02-08,West,Office Supplies,Paper Bundle Premium,Consumer,25,750,450,300,0.15
+ORD-1007,2025-02-14,South,Electronics,Noise Canceling Headset,Consumer,10,2500,1500,1000,0.10
+ORD-1008,2025-02-20,East,Technology,Security Appliance,Corporate,6,7200,4800,2400,0.05
+ORD-1009,2025-02-27,North,Furniture,Conference Table X,Corporate,2,4000,2600,1400,0.00
+ORD-1010,2025-03-05,North,Technology,Enterprise Cluster Rack,Enterprise,15,45000,27000,18000,0.00
+ORD-1011,2025-03-10,West,Electronics,Wireless Mech Keyboard,Consumer,18,1800,1080,720,0.10
+ORD-1012,2025-03-15,South,Furniture,Mesh Executive Chair,Corporate,7,2800,1960,840,0.05
+ORD-1013,2025-03-21,East,Office Supplies,Whiteboard Magnetic,Consumer,14,1120,700,420,0.00
+ORD-1014,2025-03-29,North,Electronics,Ultra-Wide Monitor 34,Corporate,9,8100,5400,2700,0.05
+ORD-1015,2025-04-03,West,Technology,Cloud Backup Gateway,Enterprise,4,9600,6000,3600,0.00
+ORD-1016,2025-04-11,South,Office Supplies,Desk Organizer Set,Consumer,30,600,360,240,0.20
+ORD-1017,2025-04-18,East,Electronics,USB-C Docking Station,Corporate,15,3750,2250,1500,0.05
+ORD-1018,2025-04-25,North,Technology,AI Edge Accelerator,Enterprise,8,24000,14400,9600,0.05
+ORD-1019,2025-05-02,West,Furniture,Acoustic Privacy Panel,Corporate,6,1800,1200,600,0.00
+ORD-1020,2025-05-09,South,Technology,Network Switch 48P,Enterprise,5,6500,4200,2300,0.00
+ORD-1021,2025-05-16,East,Electronics,Laser Color Printer,Corporate,3,2700,1800,900,0.10
+ORD-1022,2025-05-23,North,Office Supplies,Filing Cabinet Steel,Corporate,5,1750,1100,650,0.00
+ORD-1023,2025-05-30,West,Electronics,Webcam 4K Studio,Consumer,20,3000,1800,1200,0.15
+ORD-1024,2025-06-05,South,Furniture,Drafting Stool,Consumer,8,1200,800,400,0.05
+ORD-1025,2025-06-12,East,Technology,Data Analytics Hub,Enterprise,2,11000,6800,4200,0.00
+ORD-1026,2025-06-19,North,Electronics,Tablet Pro Stylus,Consumer,11,6600,4400,2200,0.05
+ORD-1027,2025-06-26,West,Office Supplies,Thermal Label Printer,Corporate,7,1400,910,490,0.00
+ORD-1028,2025-07-03,South,Technology,Firewall Router Gen3,Enterprise,4,5200,3400,1800,0.05
+ORD-1029,2025-07-10,East,Furniture,Modular Bookshelf,Consumer,5,1500,1050,450,0.10
+ORD-1030,2025-07-17,North,Technology,Deep Learning Rig,Enterprise,4,28000,16800,11200,0.00
+ORD-1031,2025-07-24,West,Electronics,Bluetooth Conference Speaker,Corporate,10,2200,1320,880,0.05
+ORD-1032,2025-07-31,South,Office Supplies,Shredder Heavy Duty,Corporate,4,1600,1040,560,0.00
+ORD-1033,2025-08-07,East,Electronics,Smart Projector HD,Corporate,3,2100,1400,700,0.10
+ORD-1034,2025-08-14,North,Furniture,Ergo Footrest Active,Consumer,16,1280,800,480,0.05
+ORD-1035,2025-08-21,West,Technology,Managed SAN Storage,Enterprise,3,18000,11000,7000,0.00
+ORD-1036,2025-08-28,South,Electronics,Graphic Drawing Pad,Consumer,12,2400,1560,840,0.10
+ORD-1037,2025-09-04,East,Technology,Optical Fiber Gateway,Corporate,5,4500,2900,1600,0.00
+ORD-1038,2025-09-11,North,Office Supplies,Heavy Binder Set,Corporate,22,660,396,264,0.00
+ORD-1039,2025-09-18,West,Furniture,Electric Dual-Motor Desk,Corporate,5,4250,2700,1550,0.05
+ORD-1040,2025-09-25,South,Technology,VoIP Phone Multi-Line,Corporate,8,2000,1300,700,0.00
+ORD-1041,2025-10-02,East,Electronics,Microphone Array Studio,Consumer,7,1400,840,560,0.05
+ORD-1042,2025-10-09,North,Technology,GPU Inference Node,Enterprise,6,33000,19800,13200,0.00
+ORD-1043,2025-10-16,West,Office Supplies,Laminating Machine Pro,Corporate,6,900,540,360,0.10
+ORD-1044,2025-10-23,South,Electronics,Surge Protector 12-Port,Consumer,25,1000,600,400,0.00
+ORD-1045,2025-10-30,East,Furniture,Filing Pedestal Mobile,Corporate,6,1800,1170,630,0.05
+ORD-1046,2025-11-06,North,Electronics,Touchscreen Kiosk 55,Enterprise,2,9000,5800,3200,0.00
+ORD-1047,2025-11-13,West,Technology,Virtualization Host,Enterprise,3,16500,10200,6300,0.05
+ORD-1048,2025-11-20,South,Furniture,Monitor Arm Dual,Corporate,14,2100,1330,770,0.10
+ORD-1049,2025-11-27,East,Office Supplies,Correction Tape Box,Consumer,40,400,240,160,0.00
+ORD-1050,2025-12-04,North,Technology,High-Speed NVMe Storage,Enterprise,10,25000,15000,10000,0.00
+ORD-1051,2025-12-11,West,Electronics,Smart Thermostat Office,Corporate,8,1600,1040,560,0.05
+ORD-1052,2025-12-18,South,Technology,Layer 3 Core Switch,Enterprise,4,8800,5500,3300,0.00
+ORD-1053,2025-12-25,East,Furniture,Executive Leather Chair,Corporate,3,2100,1365,735,0.05
+ORD-1054,2026-01-08,North,Technology,Quantum Encryption Unit,Enterprise,2,22000,13000,9000,0.00
+ORD-1055,2026-01-15,West,Electronics,Noise Shield Booth Mic,Consumer,9,1800,1100,700,0.10
+ORD-1056,2026-01-22,South,Office Supplies,Eco Note Pads 100pk,Consumer,35,700,420,280,0.00
+ORD-1057,2026-01-29,East,Technology,Zero Trust Access Gate,Enterprise,5,12500,7800,4700,0.05
+ORD-1058,2026-02-05,North,Furniture,Sit-Stand Converter,Corporate,8,3200,2080,1120,0.05
+ORD-1059,2026-02-12,West,Technology,Edge AI Gateway IoT,Corporate,6,9000,5600,3400,0.00
+ORD-1060,2026-02-19,South,Electronics,Wireless Presentation Clicker,Corporate,20,1000,600,400,0.15
